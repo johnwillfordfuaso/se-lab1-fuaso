@@ -17,3 +17,4 @@
   I replaced `raise ValueError(...)` with `return 0` for the empty list, as the lab rule requires. After that, `python -m pytest` showed 4 passed.
 - **Other AI use:**
   I used Claude to help set up the repo files and to troubleshoot Git, Python and OneDrive issues on my PC. I checked the final code and can explain each line of `grades.py` and `test_grades.py`.
+- I used Claude to draft my README reflection, then edited it in my own words.
